@@ -6,8 +6,8 @@ source("data-raw/gwas_utils.R")
 
 options(timeout = 5000000)
 
-catalog_version_date <- '2026-10-29'
-ebi_catalog_version_date <- '2026-10-29'
+catalog_version_date <- '2026-12-08'
+ebi_catalog_version_date <- '2026-12-08'
 fname_catalog_associations <-
   file.path(
     "data-raw",
@@ -140,7 +140,7 @@ gwas_hits_pr_rsid[['all']] <- as.data.frame(
   )
 
 
-version_bumped <- "1.6.5"
+version_bumped <- "1.6.6"
 
 for (c in gwas_collections) {
 
